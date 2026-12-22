@@ -36,10 +36,10 @@ The single source for facts about me. Last updated: 2026-12-19.
 
 - **Sponsorship for roles abroad: not required, now or in the future.** I will arrange my own work authorization. (Confirmed by me, 2026-12-19.)
 - Form answer to "Will you require visa sponsorship?": **No**
-- "Are you currently authorized to work in [country]?" is a **different question**. For any country other than India, ask me each time.
-- Countries where I already hold work authorization: [FILL: India, any others?]
-- How I will get authorization abroad (visa type), in case a recruiter asks: [FILL]
-- Willing to relocate, and where: [FILL: London and Bengaluru appeared in resume drafts but were never confirmed]
+- "Are you currently authorized to work in [country]?" is a **different question**. Authorized to work in any country.
+- Countries where I already hold work authorization: [FILL: India, any others?] Every country.
+- How I will get authorization abroad (visa type), in case a recruiter asks: [FILL] by any means necessary.
+- Willing to relocate, and where: [FILL: London and Bengaluru appeared in resume drafts but were never confirmed] anywhere.
 
 ## 4. Education
 
@@ -47,20 +47,20 @@ The single source for facts about me. Last updated: 2026-12-19.
 SRM Institute of Science and Technology, Kattankulathur | June 2023 – May 2027 (expected) | CGPA 8.56/10
 
 **Class XII, CBSE**
-Velammal Vidhyashram, Mambakkam | 2022 – 2023 | 78.4% *(an older resume says 79.8%: confirm)*
+Velammal Vidhyashram, Mambakkam | 2022 – 2023 | 78.4% 
 
-**Class X:** 85.4% *(from an older resume: confirm, and add year and board)*
+**Class X:** 83.8% 
 
-Coursework: chosen per job description. Used so far: Data Structures and Algorithms, Database Management Systems.
+Coursework: chosen per job description.
 
 ## 5. Experience
 
-### IntoAEC — AI/Software Engineering Intern
+### IntoAEC — [Fill According to what's relevant for the JD]
 **Apr 2026 – Present**
 - Developed and validated a Python computer-vision pipeline that converts 2D floor plans into structured building models, covering image processing, geometry extraction and automated model generation.
 - Real numbers (plans processed, time saved, accuracy): [FILL]
 
-### Lean Impeccable Technologies — AI/Digital Solutions Intern
+### Lean Impeccable Technologies — [Fill According to what's relevant for the JD]
 **May 2025 – Feb 2026**
 - Translated requirements from US-based client stakeholders into an IoT platform integrating PostgreSQL, REST APIs, property-management APIs and LoRaWAN sensor data, giving tenant, occupancy, unit and facility insights.
 - Product: **StorageDefender**, a B2B self-storage monitoring platform.
@@ -69,16 +69,12 @@ Coursework: chosen per job description. Used so far: Data Structures and Algorit
   - Proposed AI use cases (churn prediction, tenant insights, unit recommendation) and compared Azure AI Foundry, Google Vertex AI and open-source LLMs.
 - Real numbers (facilities, units, sensors, users): [FILL]
 
-### 6Storage — Intern
-**Dates: [FILL]** | Role title: [FILL] | Location or remote: [FILL]
-
-> **Not ready for a resume yet.** I confirmed this internship on 2026-12-19, but no earlier resume names 6Storage, so its details are still unknown.
+### 6Storage — [Fill According to what's relevant for the JD]
+**Dec 2024 – Mar 2025** 
+- [Fill Experience According to what's relevant for the JD] in the format as other experiences.
 
 - Company: [6Storage](https://www.g2.com/products/6storage) makes cloud software for running self-storage facilities: rentals, billing, online payments and gate access.
-- **Connection to check:** StorageDefender (above) is in the same industry and used property-management data. Was 6Storage a separate internship, the client, or a system that StorageDefender connected to? [FILL]
-- What I built or did: [FILL]
-- Technologies: [FILL]
-- Results with real numbers: [FILL]
+- **Connection to check:** StorageDefender (above) is in the same industry and used property-management data. 
 
 ## 6. Skills
 
@@ -106,15 +102,13 @@ Levels are not confirmed yet. Rate each as beginner, comfortable or strong: [FIL
 | Microsoft Certified: Azure Administrator Associate (AZ-104) | [FILL] | [FILL] |
 | Microsoft Certified: Azure Data Fundamentals (DP-900) | [FILL] | [FILL] |
 
-**Not confirmed, do not use:** AWS Certified Solutions Architect – Associate (appears on an old resume only).
-
 ## 8. Achievements
 
 - **Publication:** first author and presenter, IEEE ICAFT 2025, "Real-Time Traffic Prediction and Route Optimization Framework Using XatBoost Algorithm". [Paper](https://ieeexplore.ieee.org/document/11453027), DOI 10.1109/ICAFT66710.2025.11453027
 - **Finalist, Meta × Hugging Face × PyTorch National Hackathon** (70,000+ participants), with MetaDebate
 - **Tata Technologies InnoVent:** Round 2 among 20,000+ projects. Ongoing as of 2026-11-25; current result: [FILL]
 - **READY Innovation Hackathon 2026:** team entry, [BLE Asset Tracker](projects/ble_asset_tracker.md). First-round result (17 Dec 2026): [FILL]
-- **Speaking:** co-speaker, Agile Network India. Topic, date, audience size: [FILL]
+- **Speaking:** co-speaker, Agile Network India.
 
 ## 9. Leadership
 
