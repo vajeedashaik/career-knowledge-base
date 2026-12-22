@@ -1,0 +1,15 @@
+# secrets and local files
+.env
+.env.*
+*.key
+*.pem
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# tool output
+.playwright-mcp/
+node_modules/
