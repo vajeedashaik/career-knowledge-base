@@ -1,9 +1,10 @@
 # EUR public research health
 
-Last successful run · 2026-12-23 09:32 IST
+Last successful run · 2026-12-23 12:33 IST
 
-Public research was saved and verified. Some recruiting pages were inaccessible or redirected.
+Public research saved and verified. Some recruitment pages could not be read directly.
 
+- [Software and product roles](../research/EUR/2026-12-23-1232-software-and-product.md)
 - [Software and automation roles](../research/EUR/2026-12-23-0932-software-automation.md)
 - [Engineering and design roles](../research/EUR/2026-12-23-0832-software-and-design.md)
 - [European software and graduate programmes](../research/EUR/2026-12-23-0528-programmes.md)
