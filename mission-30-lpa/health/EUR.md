@@ -1,9 +1,10 @@
 # EUR public research health
 
-Last successful run · 2026-12-23 18:39 IST
+Last successful run · 2026-12-23 18:56 IST
 
-Public research and commit read-back succeeded. Some recruiting pages were inaccessible.
+Public research and commit read-back succeeded. Some employer portals returned incomplete pages.
 
+- [UK graduate cloud and software opportunities](../research/EUR/2026-12-23-184915-uk-cloud-graduates.md)
 - [Simulation and software testing](../research/EUR/2026-12-23-1839-simulation-and-testing.md)
 - [CAD and software engineering programmes](../research/EUR/2026-12-23-1631-cad-and-software.md)
 - [AI and summer research programmes](../research/EUR/2026-12-23-1535-ai-and-summer-research.md)
