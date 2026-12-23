@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-24 01:15 IST
+Last successful run · 2026-12-24 02:15 IST
 
-Official research pages checked and public notes verified by commit read-back. Some application pages did not provide readable details.
+Official career pages and public research read-back succeeded. Some application pages did not provide readable details.
 
+- [Applied AI and early-career role checks](../research/BLR/2026-12-24-021004-applied-ai-and-product.md)
 - [Early-career roles · 2026-12-24 01:15 IST](../research/BLR/2026-12-24-011004-early-career-roles.md)
 - [Role status recheck · 23:10](../research/BLR/2026-12-23-2310-role-status-recheck.md)
 - [Early-career role recheck · 22:10](../research/BLR/2026-12-23-2210-role-recheck.md)
