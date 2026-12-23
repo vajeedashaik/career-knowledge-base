@@ -1,4 +1,4 @@
-Last successful run · 2026-12-24 02:44 IST
+Last successful run · 2026-12-24 03:47 IST
 
 Public research verified. Some recruiting pages returned no readable text.
 
@@ -53,3 +53,5 @@ Public research verified. Some recruiting pages returned no readable text.
 [Graduate engineering · 2026-12-24 00:45 IST](../research/EAST/2026-12-24-003940-graduate-engineering.md)
 
 [Software recruitment · 2026-12-24 02:44 IST](../research/EAST/2026-12-24-023940-software-recruitment.md)
+
+[Engineering intakes · 2026-12-24 03:47 IST](../research/EAST/2026-12-24-033939-engineering-intakes.md)
