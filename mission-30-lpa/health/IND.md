@@ -1,9 +1,10 @@
 # IND public research health
 
-Last successful public research run · 2026-12-23 13:37 IST
+Last successful public research run · 2026-12-23 17:35 IST
 
-Official careers pages and public research commit verified. Some job portals provided indexed requirements only.
+Public research and commit read-back succeeded. Some career pages had limited content.
 
+- [Software and data requirements, 2026-12-23](../research/IND/2026-12-23-1735-software-and-data.md)
 - [Connectivity check](../checks/IND.md)
 - [Career-page research, 2026-12-23](../research/IND/2026-12-23-0200-career-pages.md)
 - [Engineering roles, 2026-12-23](../research/IND/2026-12-23-0331-engineering.md)
