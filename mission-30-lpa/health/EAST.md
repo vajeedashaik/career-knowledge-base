@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 14:43 IST
+Last successful run · 2026-12-23 15:45 IST
 
 Public research saved and verified. Some recruitment pages returned no readable content.
 
@@ -32,3 +32,5 @@ Public research saved and verified. Some recruitment pages returned no readable 
 [Systems and software roles · 23 December 2026](../research/EAST/2026-12-23-1346-systems-and-software.md)
 
 [Recruitment requirements · 23 December 2026 · 14:43 IST](../research/EAST/2026-12-23-1443-recruitment-requirements.md)
+
+[Technology programmes · 2026-12-23 15:45 IST](../research/EAST/2026-12-23-1545-technology-programmes.md)
