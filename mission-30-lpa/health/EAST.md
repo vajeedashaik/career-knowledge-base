@@ -1,6 +1,6 @@
-Last successful run · 2026-12-24 00:45 IST
+Last successful run · 2026-12-24 02:44 IST
 
-Public research verified. Some recruiting pages required JavaScript.
+Public research verified. Some recruiting pages returned no readable text.
 
 [Japan and Singapore · 2026-12-23](../research/EAST/2026-12-23-0240-japan-singapore.md)
 
@@ -51,3 +51,5 @@ Public research verified. Some recruiting pages required JavaScript.
 [Engineering and AI programmes · 2026-12-23 23:45 IST](../research/EAST/2026-12-23-233939-engineering-intakes.md)
 
 [Graduate engineering · 2026-12-24 00:45 IST](../research/EAST/2026-12-24-003940-graduate-engineering.md)
+
+[Software recruitment · 2026-12-24 02:44 IST](../research/EAST/2026-12-24-023940-software-recruitment.md)
