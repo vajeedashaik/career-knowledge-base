@@ -1,2 +1,2 @@
 Public research connectivity check: BLR
-2026-12-23
+Verification date: 2026-12-23
