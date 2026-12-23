@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 11:44 IST
+Last successful run · 2026-12-23 12:50 IST
 
 Public research saved and verified. Some employer pages were inaccessible or redirected.
 
@@ -26,3 +26,5 @@ Public research saved and verified. Some employer pages were inaccessible or red
 [Singapore internship requirements · 23 December 2026](../research/EAST/2026-12-23-1047-singapore-internship.md)
 
 [Engineering and technical sales · 23 December 2026](../research/EAST/2026-12-23-1144-engineering-and-technical-sales.md)
+
+[Graduate systems and automation · 23 December 2026](../research/EAST/2026-12-23-1248-graduate-systems.md)
