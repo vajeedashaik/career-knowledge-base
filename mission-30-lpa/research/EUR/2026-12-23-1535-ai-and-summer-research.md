@@ -1,0 +1,11 @@
+# European engineering and summer research programmes
+
+Verified 2026-12-23
+
+- [Cambridge Consultants · Graduate AI Engineer (2027 start)](https://www.cambridgeconsultants.com/jobs/cambridgeconsultantslimited/graduate-ai-engineer-2027-start/?gh_jid=4995814101) · Relevant technical academic background, strong Python and version control. May to October 2027 start. Rolling recruitment until filled. [UK early careers visa guidance](https://www.cambridgeconsultants.com/careers/early-careers/).
+- [European Southern Observatory · Summer Research Programme, Project F](https://recruitment.eso.org/jobs/2026_0086) · Garching, 28 June to 6 August 2027. At least two years of STEM study by 30 June, pre-PhD, spoken and written English, physics, programming and data analysis. [Application and reference deadline](https://www.eso.org/sci/meetings/2027/SummerResearch2027/faq.html) 31 January 2027 at 23:59 CET.
+- [MCQST · Summer Bachelor Program](https://www.mcqst.de/support/summer-bachelor-program/index.html) · Munich, 1–27 August 2027. Bachelor’s students in relevant subjects including computer science. Final-year students may apply. Deadline 1 February 2027.
+- [Complexity Science Hub · Summer Internship Program](https://csh.ac.at/education/internships/) · Vienna, six to ten weeks within 15 June to 1 September 2027. Degree enrolment during the programme and English proficiency required. Apply through the portal by 11 January 2027.
+- [Nordic Semiconductor · Long-Range R&D Algorithm & Software summer internship](https://careers.nordicsemi.com/jobs/8837759-summer-internship-long-range-r-d-2027-algorithm-software) · On site in Finland. Work rights for the duration required. No relocation support. Deadline 28 February 2027.
+- [Golbriak Space · Embedded Software & Firmware Engineer](https://golbriak.space/embedded-software-firmware-engineer/) · Firmware development, analogue and digital PCB troubleshooting and C1 or equivalent English.
+- [Ryanair Labs · IT Labs Graduate Programme 2027](https://jobs.smartrecruiters.com/RyanairGroupHoldings/744000151784049-it-labs-graduate-programme-2027) · Dublin, September 2027 start. Unrestricted Irish work rights and free travel across the network required. Applications close 31 January 2027.
