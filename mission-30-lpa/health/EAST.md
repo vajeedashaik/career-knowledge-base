@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 19:51 IST
+Last successful run · 2026-12-23 20:45 IST
 
 Public research committed and verified. Some recruiting pages required JavaScript or were unavailable.
 
@@ -41,3 +41,5 @@ Public research committed and verified. Some recruiting pages required JavaScrip
 [Software and systems roles · 2026-12-23 18:48 IST](../research/EAST/2026-12-23-1846-software-and-systems.md)
 
 [Graduate engineering requirements · 2026-12-23 19:51 IST](../research/EAST/2026-12-23-193939-graduate-engineering.md)
+
+[Cloud engineering and research programmes · 2026-12-23](../research/EAST/2026-12-23-203939-cloud-and-research.md)
