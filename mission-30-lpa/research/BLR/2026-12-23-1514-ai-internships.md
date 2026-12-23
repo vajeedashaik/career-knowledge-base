@@ -1,0 +1,7 @@
+# BLR public research — 2026-12-23 15:14 IST
+
+Verified from official employer pages on 23 December 2026.
+
+- [PayPal — Machine Learning, AI Intern, R0139940](https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940): full-time, three-month internship with Bangalore and Chennai locations. The role says no prior professional experience is required and covers LLM applications, agents, RAG, evaluation frameworks, Python, SQL, PyTorch or Hugging Face. PayPal states that its balanced hybrid model applies to most employees, with three office days and two flexible days. The listing does not state a start date, graduation-year requirement or closing date.
+- [Quantaleap — AI Intern, QL-10001](https://www.quantaleap.com/careers/open-roles/ai-intern): Bengaluru internship posted 9 December 2026. It accepts candidates pursuing or recently completing a CS, AI or related degree and asks for Python, machine-learning basics, data structures, statistics and mathematics. The official page requires a résumé in its application form. Work mode, start date, duration and closing date are not stated.
+- [NTT DATA — Associate Graduate, R-153193](https://nttlimited.wd3.myworkdayjobs.com/en-US/ntt_careers/job/Bengaluru-India/Associate-Graduate_R-153193): Bengaluru hybrid, full time and entry level. The official listing still shows an application end date of 25 December 2026. The start date remains unstated.
