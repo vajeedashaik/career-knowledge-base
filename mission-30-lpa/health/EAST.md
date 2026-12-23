@@ -1,6 +1,6 @@
-Last successful run · 2026-12-23 13:48 IST
+Last successful run · 2026-12-23 14:43 IST
 
-Public research saved and verified. Some employer pages were inaccessible or redirected.
+Public research saved and verified. Some recruitment pages returned no readable content.
 
 [Japan and Singapore · 2026-12-23](../research/EAST/2026-12-23-0240-japan-singapore.md)
 
@@ -30,3 +30,5 @@ Public research saved and verified. Some employer pages were inaccessible or red
 [Graduate systems and automation · 23 December 2026](../research/EAST/2026-12-23-1248-graduate-systems.md)
 
 [Systems and software roles · 23 December 2026](../research/EAST/2026-12-23-1346-systems-and-software.md)
+
+[Recruitment requirements · 23 December 2026 · 14:43 IST](../research/EAST/2026-12-23-1443-recruitment-requirements.md)
