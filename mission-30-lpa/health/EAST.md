@@ -1,6 +1,6 @@
-Last successful run · 2026-12-24 03:47 IST
+Last successful run · 2026-12-24 04:45 IST
 
-Public research verified. Some recruiting pages returned no readable text.
+Public research verified. Some careers pages returned incomplete content.
 
 [Japan and Singapore · 2026-12-23](../research/EAST/2026-12-23-0240-japan-singapore.md)
 
@@ -55,3 +55,5 @@ Public research verified. Some recruiting pages returned no readable text.
 [Software recruitment · 2026-12-24 02:44 IST](../research/EAST/2026-12-24-023940-software-recruitment.md)
 
 [Engineering intakes · 2026-12-24 03:47 IST](../research/EAST/2026-12-24-033939-engineering-intakes.md)
+
+[Software and cloud recruitment · 2026-12-24 04:45 IST](../research/EAST/2026-12-24-043939-software-and-cloud.md)
