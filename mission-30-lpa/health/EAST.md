@@ -1,4 +1,4 @@
-Last successful run: 2026-12-23 07:48 IST
+Last successful run: 2026-12-23 08:46 IST
 
 Public research health: GitHub write and read-back verified. Some job portals were inaccessible or required JavaScript.
 
@@ -13,3 +13,8 @@ Public research health: GitHub write and read-back verified. Some job portals we
 [Software and systems · 2026-12-23](../research/EAST/2026-12-23-0651-software-and-systems.md)
 
 [Engineering and internships · 2026-12-23](../research/EAST/2026-12-23-0748-engineering-intakes.md)
+
+
+[Japan and Korea engineering · 2026-12-23](../research/EAST/2026-12-23-0840-japan-korea-engineering.md)
+
+[Software development · 2026-12-23](../research/EAST/2026-12-23-0846-software-development.md)
