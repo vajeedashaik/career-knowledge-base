@@ -21,3 +21,5 @@ Public research access, revision-checked commits and read-back succeeded. No gen
 - [Bengaluru engineering roles · 04:10](../research/BLR/2026-12-23-0410-engineering.md)
 - [Bengaluru engineering roles · 03:10](../research/BLR/2026-12-23-bengaluru-engineering-0310.md)
 - [Connectivity check](../checks/BLR.md)
+
+[Graduate internship checks · 2026-12-23 20:10 IST](../research/BLR/2026-12-23-2010-graduate-internships.md)
