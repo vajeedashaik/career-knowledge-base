@@ -1,6 +1,6 @@
-Last successful run · 2026-12-23 15:45 IST
+Last successful run · 2026-12-23 16:44 IST
 
-Public research saved and verified. Some recruitment pages returned no readable content.
+Public research committed and verified. Some recruitment pages could not be read.
 
 [Japan and Singapore · 2026-12-23](../research/EAST/2026-12-23-0240-japan-singapore.md)
 
@@ -34,3 +34,5 @@ Public research saved and verified. Some recruitment pages returned no readable 
 [Recruitment requirements · 23 December 2026 · 14:43 IST](../research/EAST/2026-12-23-1443-recruitment-requirements.md)
 
 [Technology programmes · 2026-12-23 15:45 IST](../research/EAST/2026-12-23-1545-technology-programmes.md)
+
+[Engineering and graduate programmes · 2026-12-23 16:44 IST](../research/EAST/2026-12-23-1644-engineering-programmes.md)
