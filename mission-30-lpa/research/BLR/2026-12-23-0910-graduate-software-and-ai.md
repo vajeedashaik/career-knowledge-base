@@ -1,0 +1,10 @@
+# Bengaluru graduate software and AI research
+
+Verified 2026-12-23.
+
+- [Visa · SW Engineer / New Grad Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer_REF084471W/) — Bengaluru hybrid, full-time. The official recruiting listing describes recent graduates starting in 2027, a computer-science or related degree, software development skills, and at least three office days per week.
+- [WEX · Software Development Engineer 1-2](https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/India---Bangalore/Software-Development-Engineer-1-2_R22939) — Bangalore full-time. The official listing covers agentic AI, machine learning, data and risk work and asks for a computer-science, machine-learning or software-related degree, programming, testing and production monitoring.
+- [BETSOL · Technical Support Engineer](https://jobs.smartrecruiters.com/betsol/744000159698729) — Full-time technical support for international clients by voice and chat. Freshers are encouraged to apply; English communication, computer, internet and networking knowledge and willingness for a 24×7 environment are stated. The posting names Bangalore and Belagavi offices but does not identify one role location.
+- [Sattva Consulting · Data Intern, India Data Insights](https://careers.kula.ai/sattva/59135-data-intern-india-data-insights) — Delhi or Bengaluru hybrid, two office days and three work-from-home days, for at least three months. Work includes data cleaning, pipelines, analysis, dashboards, SQL, Python, R and Tableau.
+- [Sattva Consulting · year-round internship profile form](https://careers.kula.ai/sattva/59139-sattva-internship-form) — Bengaluru onsite profile repository. The page explicitly says it does not represent an immediate opening and asks applicants not to follow up.
+- [FOX Corporation · Intern, AI/ML Engineer](https://www.foxcareers.com/Search/JobDetail/R50034401/intern-ai-ml-engineer-fox-corporation?pageLanguage=en-US) — The official job URL now redirects to “Job Not Found”; the listing is no longer available.
