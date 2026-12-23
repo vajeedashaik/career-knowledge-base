@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 14:15 IST
+Last successful run · 2026-12-23 15:14 IST
 
-Public research access, research commit verification and read-back succeeded. No generic connectivity blocker. NTT DATA R-153193 closes 2026-12-25. Several other Bengaluru routes still omit a post-May-2027 start window.
+Public research access, research commit verification and read-back succeeded. No generic connectivity blocker. PayPal R0139940 is a new three-month AI internship with Bangalore and Chennai locations, but the start date and official closing date are unstated. NTT DATA R-153193 closes 2026-12-25.
 
+- [AI internships · 15:14](../research/BLR/2026-12-23-1514-ai-internships.md)
 - [Fresh careers check · 14:15](../research/BLR/2026-12-23-1415-fresh-careers-check.md)
 - [Careers and graduate deadline · 13:15](../research/BLR/2026-12-23-1315-careers-and-deadline.md)
 - [Early-career AI and software research · 12:10](../research/BLR/2026-12-23-1210-early-career-ai-software.md)
