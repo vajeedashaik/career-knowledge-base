@@ -1,0 +1,8 @@
+# Bengaluru graduate internship checks
+
+Verified 2026-12-23
+
+- [Walmart Global Tech · Grad Intern — No Work Experience · R-2580222](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Grad-Intern---No-Work-Experience_R-2580222) · Bengaluru, full time. The indexed official listing requires a current engineering bachelor’s or master’s student graduating in 2027, aggregate score of at least 7, computer-science fundamentals and C, C++ or Java. It does not display internship dates or a closing date.
+- [Walmart Global Tech · Grad Intern — No Work Experience · R-2572522](https://walmart.wd504.myworkdayjobs.com/walmartexternal/job/in-ka-bangalore-home-office-ptpp1/grad-intern---no-work-experience_r-2572522) · Bengaluru, full time. The indexed official listing carries the same 2027 graduation, aggregate score and programming criteria. It does not display internship dates or a closing date.
+- [Merkle Science · Software Engineer Intern, Frontend](https://jobs.lever.co/merklescience/20675d00-156c-4f3f-a9bf-4cacee176bc2) · Bangalore, full-time hybrid for one year. The official listing restricts eligibility to final-year 2027 B.Tech, B.E. or dual-degree students from IIT, NIT or IIIT.
+- [Airbus · Artificial Intelligence for Systems Engineering Intern · JR10449573](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Artificial-Intelligence-For-Systems-Engineering-Intern_JR10449573) · Bangalore-area internship. The indexed official listing says the six-month internship ideally starts in January 2027, subject to flexibility.
