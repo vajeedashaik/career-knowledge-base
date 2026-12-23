@@ -1,9 +1,10 @@
 # EUR public research health
 
-Last successful run · 2026-12-23 14:33 IST
+Last successful run · 2026-12-23 15:36 IST
 
-Public research saved and verified. Some recruitment pages returned no readable content.
+Public research verified at commit. Some recruitment pages could not be reopened.
 
+- [AI and summer research programmes](../research/EUR/2026-12-23-1535-ai-and-summer-research.md)
 - [European summer software roles](../research/EUR/2026-12-23-1432-summer-software.md)
 - [Software and product roles](../research/EUR/2026-12-23-1232-software-and-product.md)
 - [Software and automation roles](../research/EUR/2026-12-23-0932-software-automation.md)
