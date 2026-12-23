@@ -1,6 +1,6 @@
-Last successful run · 2026-12-23 18:48 IST
+Last successful run · 2026-12-23 19:51 IST
 
-Public research committed and verified. Some recruitment pages returned incomplete content.
+Public research committed and verified. Some recruiting pages required JavaScript or were unavailable.
 
 [Japan and Singapore · 2026-12-23](../research/EAST/2026-12-23-0240-japan-singapore.md)
 
@@ -39,3 +39,5 @@ Public research committed and verified. Some recruitment pages returned incomple
 [Engineering and research requirements · 2026-12-23 17:47 IST](../research/EAST/2026-12-23-1746-engineering-requirements.md)
 
 [Software and systems roles · 2026-12-23 18:48 IST](../research/EAST/2026-12-23-1846-software-and-systems.md)
+
+[Graduate engineering requirements · 2026-12-23 19:51 IST](../research/EAST/2026-12-23-193939-graduate-engineering.md)
