@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 09:10 IST
+Last successful run · 2026-12-23 10:10 IST
 
-Public research access, commit verification and read-back succeeded. Some current listings did not state start dates, deadlines or complete location and eligibility details; one official listing had closed.
+Public research access, commit verification and read-back succeeded. Current listings still omit some start dates, deadlines or exact work patterns; several indexed roles were expired or closed on live verification.
 
+- [Entry AI and software research · 10:10](../research/BLR/2026-12-23-1010-entry-ai-and-software.md)
 - [Graduate software and AI research · 09:10](../research/BLR/2026-12-23-0910-graduate-software-and-ai.md)
 - [Bengaluru AI and software research · 08:18](../research/BLR/2026-12-23-0818-bengaluru-ai-software.md)
 - [Graduate and applied-AI roles · 07:10](../research/BLR/2026-12-23-0710-graduate-and-applied-ai.md)
