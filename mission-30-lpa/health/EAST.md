@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 22:46 IST
+Last successful run · 2026-12-23 23:45 IST
 
 Public research committed and verified. Some recruiting pages required JavaScript or were unavailable.
 
@@ -47,3 +47,5 @@ Public research committed and verified. Some recruiting pages required JavaScrip
 [Graduate programmes and internships · 2026-12-23](../research/EAST/2026-12-23-213940-graduate-programmes.md)
 
 [Graduate requirements · 2026-12-23 22:46 IST](../research/EAST/2026-12-23-223939-graduate-requirements.md)
+
+[Engineering and AI programmes · 2026-12-23 23:45 IST](../research/EAST/2026-12-23-233939-engineering-intakes.md)
