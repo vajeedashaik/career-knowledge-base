@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 10:46 IST
+Last successful run · 2026-12-23 10:47 IST
 
 Public research saved and verified. Some employer pages were inaccessible or redirected.
 
@@ -22,3 +22,5 @@ Public research saved and verified. Some employer pages were inaccessible or red
 [Engineering and consulting · 2026-12-23](../research/EAST/2026-12-23-0944-engineering-consulting.md)
 
 [Engineering requirements · 23 December 2026 · 10:46 IST](../research/EAST/2026-12-23-1045-engineering-requirements.md)
+
+[Singapore internship requirements · 23 December 2026](../research/EAST/2026-12-23-1047-singapore-internship.md)
