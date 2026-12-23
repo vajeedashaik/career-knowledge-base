@@ -1,9 +1,10 @@
 # EUR public research health
 
-Last successful run · 2026-12-23 15:36 IST
+Last successful run · 2026-12-23 16:31 IST
 
-Public research verified at commit. Some recruitment pages could not be reopened.
+Public research and commit read-back succeeded. Some recruiting pages were inaccessible.
 
+- [CAD and software engineering programmes](../research/EUR/2026-12-23-1631-cad-and-software.md)
 - [AI and summer research programmes](../research/EUR/2026-12-23-1535-ai-and-summer-research.md)
 - [European summer software roles](../research/EUR/2026-12-23-1432-summer-software.md)
 - [Software and product roles](../research/EUR/2026-12-23-1232-software-and-product.md)
