@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 12:10 IST
+Last successful run · 2026-12-23 13:15 IST
 
-Public research access, commit verification and read-back succeeded. Several strong early-career Bengaluru listings still omit a post-May-2027 start window; one internship does not establish an onsite or hybrid arrangement.
+Public research access, connectivity write/read-back, research commit verification and read-back succeeded. NTT DATA R-153193 closes 2026-12-25. Several other Bengaluru routes still omit a post-May-2027 start window.
 
+- [Careers and graduate deadline · 13:15](../research/BLR/2026-12-23-1315-careers-and-deadline.md)
 - [Early-career AI and software research · 12:10](../research/BLR/2026-12-23-1210-early-career-ai-software.md)
 - [Entry AI internships and graduate roles · 11:18](../research/BLR/2026-12-23-1118-entry-ai-internships.md)
 - [Entry AI and software research · 10:10](../research/BLR/2026-12-23-1010-entry-ai-and-software.md)
