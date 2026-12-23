@@ -1,4 +1,4 @@
-Last successful run · 2026-12-23 17:47 IST
+Last successful run · 2026-12-23 18:48 IST
 
 Public research committed and verified. Some recruitment pages returned incomplete content.
 
@@ -37,3 +37,5 @@ Public research committed and verified. Some recruitment pages returned incomple
 [Engineering and graduate programmes · 2026-12-23 16:44 IST](../research/EAST/2026-12-23-1644-engineering-programmes.md)
 
 [Engineering and research requirements · 2026-12-23 17:47 IST](../research/EAST/2026-12-23-1746-engineering-requirements.md)
+
+[Software and systems roles · 2026-12-23 18:48 IST](../research/EAST/2026-12-23-1846-software-and-systems.md)
