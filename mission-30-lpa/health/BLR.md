@@ -1,8 +1,8 @@
-# BLR public research
+# BLR public research health
 
-Last successful run · 2026-12-24 04:16 IST
+Last successful run · 2026-12-24 05:14 IST
 
-Official career research verified. Some application pages returned incomplete listing details.
+Public research and commit read-back succeeded. Some employer pages returned incomplete content.
 
 - [Applied AI and early-career role checks](../research/BLR/2026-12-24-021004-applied-ai-and-product.md)
 - [Early-career roles · 2026-12-24 01:15 IST](../research/BLR/2026-12-24-011004-early-career-roles.md)
@@ -32,3 +32,5 @@ Official career research verified. Some application pages returned incomplete li
 - [Machine vision and software requirements · 2026-12-24 03:15 IST](../research/BLR/2026-12-24-031008-machine-vision-and-software.md)
 
 - [Robotics, software and product listings · 2026-12-24 04:16 IST](../research/BLR/2026-12-24-041003-robotics-and-software.md)
+
+- [Bengaluru QA and product engineering roles · 2026-12-24 05:14 IST](../research/BLR/2026-12-24-051006-qa-and-product-engineering.md)
