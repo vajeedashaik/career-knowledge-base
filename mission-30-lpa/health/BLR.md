@@ -1,8 +1,8 @@
 # BLR public research
 
-Last successful run · 2026-12-24 03:15 IST
+Last successful run · 2026-12-24 04:16 IST
 
-Official career research verified. Some application portals provided only indexed details.
+Official career research verified. Some application pages returned incomplete listing details.
 
 - [Applied AI and early-career role checks](../research/BLR/2026-12-24-021004-applied-ai-and-product.md)
 - [Early-career roles · 2026-12-24 01:15 IST](../research/BLR/2026-12-24-011004-early-career-roles.md)
@@ -30,3 +30,5 @@ Official career research verified. Some application portals provided only indexe
 - [Bengaluru engineering requirements · 2026-12-24 00:15 IST](../research/BLR/2026-12-24-001003-bengaluru-engineering.md)
 
 - [Machine vision and software requirements · 2026-12-24 03:15 IST](../research/BLR/2026-12-24-031008-machine-vision-and-software.md)
+
+- [Robotics, software and product listings · 2026-12-24 04:16 IST](../research/BLR/2026-12-24-041003-robotics-and-software.md)
