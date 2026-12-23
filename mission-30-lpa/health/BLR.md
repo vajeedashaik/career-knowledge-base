@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 22:10 IST
+Last successful run · 2026-12-23 23:10 IST
 
-Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official role pages were rechecked for freshness, Bengaluru location and entry-level requirements.
+Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official role pages were rechecked for freshness, Bengaluru location, work arrangement and entry-level requirements.
 
+- [Role status recheck · 23:10](../research/BLR/2026-12-23-2310-role-status-recheck.md)
 - [Early-career role recheck · 22:10](../research/BLR/2026-12-23-2210-role-recheck.md)
 - [Postcard source rechecks · 21:10](../research/BLR/2026-12-23-2110-postcard-source-rechecks.md)
 - [Graduate internship checks · 20:10](../research/BLR/2026-12-23-2010-graduate-internships.md)
