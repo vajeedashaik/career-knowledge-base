@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 16:20 IST
+Last successful run · 2026-12-23 17:12 IST
 
-Public research access, revision-checked research commits and read-back succeeded. No generic connectivity blocker. BestEx Research has an onsite Bengaluru FIX Onboarding internship with no published start or closing date. avancerPI lists a Bengaluru-hybrid graduate software role. NTT DATA R-153193 closes 2026-12-25.
+Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current employer sources were rechecked for Dvar, BridgeLiving, Cardboard, Reckon and SixSense; NTT DATA R-153193 still closes 2026-12-25.
 
+- [Current employer source rechecks · 17:12](../research/BLR/2026-12-23-1712-source-rechecks.md)
 - [Graduate and intern routes · 16:19](../research/BLR/2026-12-23-1619-graduate-and-intern-routes.md)
 - [AI internships · 15:14](../research/BLR/2026-12-23-1514-ai-internships.md)
 - [Fresh careers check · 14:15](../research/BLR/2026-12-23-1415-fresh-careers-check.md)
