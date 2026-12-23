@@ -1,6 +1,6 @@
 # BLR public research
 
-Last successful run · 2026-12-23 23:10 IST
+Last successful run · 2026-12-24 00:15 IST
 
 Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official role pages were rechecked for freshness, Bengaluru location, work arrangement and entry-level requirements.
 
@@ -25,3 +25,5 @@ Public research access, revision-checked commits and read-back succeeded. No gen
 - [Bengaluru engineering roles · 04:10](../research/BLR/2026-12-23-0410-engineering.md)
 - [Bengaluru engineering roles · 03:10](../research/BLR/2026-12-23-bengaluru-engineering-0310.md)
 - [Connectivity check](../checks/BLR.md)
+
+- [Bengaluru engineering requirements · 2026-12-24 00:15 IST](../research/BLR/2026-12-24-001003-bengaluru-engineering.md)
