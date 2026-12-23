@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 17:12 IST
+Last successful run · 2026-12-23 18:10 IST
 
-Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current employer sources were rechecked for Dvar, BridgeLiving, Cardboard, Reckon and SixSense; NTT DATA R-153193 still closes 2026-12-25.
+Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official sources were checked for entry engineering, AI internships and open professional routes. The Synopsys India jobs index lists Bengaluru Job ID 20155. Two official pages returned incomplete role content and were treated cautiously.
 
+- [Entry engineering research · 18:10](../research/BLR/2026-12-23-1810-entry-engineering.md)
 - [Current employer source rechecks · 17:12](../research/BLR/2026-12-23-1712-source-rechecks.md)
 - [Graduate and intern routes · 16:19](../research/BLR/2026-12-23-1619-graduate-and-intern-routes.md)
 - [AI internships · 15:14](../research/BLR/2026-12-23-1514-ai-internships.md)
