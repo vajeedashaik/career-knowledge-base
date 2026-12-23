@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 21:10 IST
+Last successful run · 2026-12-23 22:10 IST
 
-Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official sources were rechecked for Bengaluru company locations, public careers routes and the current Synopsys 2027 internship listing.
+Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official role pages were rechecked for freshness, Bengaluru location and entry-level requirements.
 
+- [Early-career role recheck · 22:10](../research/BLR/2026-12-23-2210-role-recheck.md)
 - [Postcard source rechecks · 21:10](../research/BLR/2026-12-23-2110-postcard-source-rechecks.md)
 - [Graduate internship checks · 20:10](../research/BLR/2026-12-23-2010-graduate-internships.md)
 - [Entry engineering research · 18:10](../research/BLR/2026-12-23-1810-entry-engineering.md)
