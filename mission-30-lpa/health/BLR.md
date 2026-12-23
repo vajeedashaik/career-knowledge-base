@@ -1,9 +1,11 @@
 # BLR public research
 
-Last successful run · 2026-12-23 18:10 IST
+Last successful run · 2026-12-23 21:10 IST
 
-Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official sources were checked for entry engineering, AI internships and open professional routes. The Synopsys India jobs index lists Bengaluru Job ID 20155. Two official pages returned incomplete role content and were treated cautiously.
+Public research access, revision-checked commits and read-back succeeded. No generic connectivity blocker. Current official sources were rechecked for Bengaluru company locations, public careers routes and the current Synopsys 2027 internship listing.
 
+- [Postcard source rechecks · 21:10](../research/BLR/2026-12-23-2110-postcard-source-rechecks.md)
+- [Graduate internship checks · 20:10](../research/BLR/2026-12-23-2010-graduate-internships.md)
 - [Entry engineering research · 18:10](../research/BLR/2026-12-23-1810-entry-engineering.md)
 - [Current employer source rechecks · 17:12](../research/BLR/2026-12-23-1712-source-rechecks.md)
 - [Graduate and intern routes · 16:19](../research/BLR/2026-12-23-1619-graduate-and-intern-routes.md)
@@ -21,5 +23,3 @@ Public research access, revision-checked commits and read-back succeeded. No gen
 - [Bengaluru engineering roles · 04:10](../research/BLR/2026-12-23-0410-engineering.md)
 - [Bengaluru engineering roles · 03:10](../research/BLR/2026-12-23-bengaluru-engineering-0310.md)
 - [Connectivity check](../checks/BLR.md)
-
-[Graduate internship checks · 2026-12-23 20:10 IST](../research/BLR/2026-12-23-2010-graduate-internships.md)
