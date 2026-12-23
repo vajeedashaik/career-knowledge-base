@@ -1,11 +1,12 @@
 # IND public research health
 
-Last successful public research run · 2026-12-23 06:35 IST
+Last successful public research run · 2026-12-23 07:37 IST
 
-Official careers pages and public research commit verified. Some product pages required browser verification.
+Official careers pages and public research commit verified. Some job detail pages were inaccessible or required JavaScript.
 
 - [Connectivity check](../checks/IND.md)
 - [Career-page research, 2026-12-23](../research/IND/2026-12-23-0200-career-pages.md)
 - [Engineering roles, 2026-12-23](../research/IND/2026-12-23-0331-engineering.md)
 - [Engineering requirements, 2026-12-23](../research/IND/2026-12-23-0436-engineering-requirements.md)
 - [Engineering and product roles, 2026-12-23](../research/IND/2026-12-23-0630-engineering-and-product.md)
+- [Applied AI and software, 2026-12-23](../research/IND/2026-12-23-0736-applied-ai-and-software.md)
