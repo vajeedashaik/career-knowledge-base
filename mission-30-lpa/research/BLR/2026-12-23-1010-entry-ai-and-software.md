@@ -1,0 +1,18 @@
+# Bengaluru entry AI and software research · 2026-12-23 10:10 IST
+
+Public-source verification only. No private candidate, contact, outreach or application data.
+
+## Current or recently current signals
+
+- **SixSense · AI Engineer** — [employer careers/about page](https://sixsense.ai/about/) and [verified ASAI listing](https://www.asaitech.in/jobs/sixsense-84f74b06-d283-4419-9454-bfb699c3044d/ai-engineer). Bengaluru entry-level role, listed as onsite on ASAI; the employer also describes hybrid flexibility in Bengaluru. Freshers and 0–2 years are accepted. Core work includes Python, PyTorch or TensorFlow, computer vision, SQL/pandas, training and inference pipelines, error analysis, product integration and customer delivery. Posted 20 December 2026. No deadline or start date was visible.
+- **GXS Bank / GRXST Software Services · Software Engineering Internship** — [official Workday listing](https://gxs.wd3.myworkdayjobs.com/GRXST/job/Bangalore-India/Software-Engineering-Internship_R-2026-10-101982). Full-time six-month internship based in the Bangalore office for computer science or engineering majors. Work may cover backend, mobile, cloud, security/DevSecOps, SRE, Kubernetes and product delivery. No start date or closing date was visible.
+- **Analog Devices · Cloud AI Engineer** — [official Workday listing](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore-RMZ/Cloud-AI-Engineer_R263733-1). Full-time entry-level Bengaluru role at RMZ Infinity Campus. Agentic AI, cloud infrastructure, CI/CD, monitoring, documentation and AI deployment are central. The listing prefers 2024–2026 graduates, so 2027 eligibility requires confirmation. No deadline was visible.
+- **Karnataka AI Hub at IIIT-Bangalore · AI Engineer** — [official careers page](https://ai-hub.iiitb.ac.in/careers/) and [official role PDF](https://ai-hub.iiitb.ac.in/wp-content/uploads/2026/12/1.5_AI_Engineer.pdf). Bengaluru role requiring a related bachelor’s or postgraduate degree and at least one year of relevant AI/ML engineering or applied research. Work includes RAG, agents, NLP, model evaluation, reproducible experiments, APIs and prototypes. One vacancy is listed; no deadline was visible.
+- **Wayground · Software Engineer Intern** — [official Lever listing](https://jobs.lever.co/Wayground/bceb284f-56bd-48a1-9c46-dec05d28dc18). Six-month full-time internship in the Bangalore office, five days per week, covering end-to-end engineering and AI-powered product work. The listing was readable on 23 December 2026; start date and deadline were not visible.
+
+## Closed, expired or incompatible signals
+
+- **Zebra Technologies · 2027 Software Engineering Internship** — [official Workday listing](https://zebra.wd501.myworkdayjobs.com/en-GB/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331). The indexed deadline was 11 December 2026, so it is expired.
+- **Google · Customer and Partner Solutions Engineering Intern** — [official job URL](https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bsms-summer-2027-english). The live page returned “Job not found” on 23 December 2026.
+- **IQVIA · Software Engineer Intern / Campus Hiring** — [official Workday listing](https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Bangalore-India/Intern_R1585023). The indexed deadline was 20 December 2026, so it is expired.
+- **Wells Fargo · 2027 Technology Program Intern** — [official Workday listing](https://wf.wd1.myworkdayjobs.com/wellsfargojobs/job/Bengaluru-India/XMLNAME-2027-Technology-Program-Intern_R-557386). The listing targets March–August 2028 graduates and carried a 28 October 2026 deadline.
