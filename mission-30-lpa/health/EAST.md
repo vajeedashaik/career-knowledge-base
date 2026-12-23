@@ -1,4 +1,4 @@
-Last successful run: 2026-12-23 04:50 IST
+Last successful run: 2026-12-23 05:49 IST
 
 Public research health: GitHub write and read-back verified. Some public job pages unavailable.
 
@@ -7,3 +7,5 @@ Public research health: GitHub write and read-back verified. Some public job pag
 [Engineering roles · 2026-12-23](../research/EAST/2026-12-23-0340-engineering.md)
 
 [Graduate requirements · 2026-12-23](../research/EAST/2026-12-23-0448-graduate-requirements.md)
+
+[Engineering intakes · 2026-12-23](../research/EAST/2026-12-23-0546-engineering-intakes.md)
