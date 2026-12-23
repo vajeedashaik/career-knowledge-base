@@ -1,9 +1,10 @@
 # BLR public research
 
-Last successful run · 2026-12-23 11:18 IST
+Last successful run · 2026-12-23 12:10 IST
 
-Public research access, commit verification and read-back succeeded. One graduate listing closes on 2026-12-25; several other listings still omit start dates or prefer earlier graduating cohorts.
+Public research access, commit verification and read-back succeeded. Several strong early-career Bengaluru listings still omit a post-May-2027 start window; one internship does not establish an onsite or hybrid arrangement.
 
+- [Early-career AI and software research · 12:10](../research/BLR/2026-12-23-1210-early-career-ai-software.md)
 - [Entry AI internships and graduate roles · 11:18](../research/BLR/2026-12-23-1118-entry-ai-internships.md)
 - [Entry AI and software research · 10:10](../research/BLR/2026-12-23-1010-entry-ai-and-software.md)
 - [Graduate software and AI research · 09:10](../research/BLR/2026-12-23-0910-graduate-software-and-ai.md)
