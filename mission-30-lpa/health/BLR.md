@@ -1,6 +1,6 @@
 # BLR public research health
 
-Last successful run · 2026-12-24 05:14 IST
+Last successful run · 2026-12-24 06:16 IST
 
 Public research and commit read-back succeeded. Some employer pages returned incomplete content.
 
@@ -34,3 +34,5 @@ Public research and commit read-back succeeded. Some employer pages returned inc
 - [Robotics, software and product listings · 2026-12-24 04:16 IST](../research/BLR/2026-12-24-041003-robotics-and-software.md)
 
 - [Bengaluru QA and product engineering roles · 2026-12-24 05:14 IST](../research/BLR/2026-12-24-051006-qa-and-product-engineering.md)
+
+- [Bengaluru testing, robotics and developer tools · 2026-12-24 06:16 IST](../research/BLR/2026-12-24-061003-testing-robotics-and-developer-tools.md)
