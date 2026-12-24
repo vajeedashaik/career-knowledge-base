@@ -1,4 +1,4 @@
-Last successful run · 2026-12-24 05:49 IST
+Last successful run · 2026-12-24 06:47 IST
 
 Public research verified. Some careers pages returned incomplete content.
 
@@ -59,3 +59,5 @@ Public research verified. Some careers pages returned incomplete content.
 [Software and cloud recruitment · 2026-12-24 04:45 IST](../research/EAST/2026-12-24-043939-software-and-cloud.md)
 
 [Graduate and internship requirements · 2026-12-24 05:49 IST](../research/EAST/2026-12-24-053944-graduate-systems.md)
+
+[Engineering intakes · 2026-12-24 06:47 IST](../research/EAST/2026-12-24-063945-engineering-intakes.md)
