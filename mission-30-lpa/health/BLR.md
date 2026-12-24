@@ -1,6 +1,6 @@
 # BLR public research health
 
-Last successful run · 2026-12-24 07:15 IST
+Last successful run · 2026-12-24 08:14 IST
 
 Public research and commit read-back succeeded. Some employer pages returned incomplete content.
 
@@ -38,3 +38,5 @@ Public research and commit read-back succeeded. Some employer pages returned inc
 - [Bengaluru testing, robotics and developer tools · 2026-12-24 06:16 IST](../research/BLR/2026-12-24-061003-testing-robotics-and-developer-tools.md)
 
 - [Bengaluru full-stack and cloud roles · 2026-12-24 07:15 IST](../research/BLR/2026-12-24-071005-full-stack-and-cloud.md)
+
+- [Bengaluru QA and apprenticeships · 2026-12-24 08:14 IST](../research/BLR/2026-12-24-081006-qa-and-apprenticeships.md)
